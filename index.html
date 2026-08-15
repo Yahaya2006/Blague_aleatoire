@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blague aléatoire — Akieni Academy</title>
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+
+  <main class="conteneur-principal">
+    <div class="carte">
+
+      <div class="zone-chargement" id="zone-chargement">
+        <div class="spinner"></div>
+        <p>Chargement d'une blague...</p>
+      </div>
+
+      <div class="zone-blague cachee" id="zone-blague">
+        <p class="question" id="question"></p>
+        <p class="reponse" id="reponse"></p>
+      </div>
+
+      <div class="zone-erreur cachee" id="zone-erreur">
+        <p>Impossible de récupérer une blague pour le moment. Vérifie ta connexion, puis réessaie.</p>
+      </div>
+
+      <a href="index.html" class="btn-nouvelle-blague">Nouvelle blague</a>
+    </div>
+  </main>
+
+  <footer class="pied">
+    <p>Blagues fournies par <a href="https://official-joke-api.appspot.com/" target="_blank">Official Joke API</a></p>
+  </footer>
+
+  <script src="scripts/blague.js"></script>
+</body>
+</html>

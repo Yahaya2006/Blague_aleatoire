@@ -1,0 +1,115 @@
+:root {
+  --vert: #10b981;
+  --rouge: #ef4444;
+  --texte: #1f2937;
+  --texte-clair: #6b7280;
+  --fond: #f9fafb;
+  --carte: #ffffff;
+  --rayon: 12px;
+  --espace: 1rem;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  line-height: 1.6;
+  color: var(--texte);
+  background: var(--fond);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.conteneur-principal {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--espace);
+}
+
+.carte {
+  background: var(--carte);
+  border-radius: var(--rayon);
+  padding: 2rem;
+  max-width: 420px;
+  width: 100%;
+  text-align: center;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, .1);
+}
+
+.cachee {
+  display: none;
+}
+
+.spinner {
+  width: 40px;
+  height: 40px;
+  border: 4px solid var(--fond);
+  border-top-color: var(--vert);
+  border-radius: 50%;
+  margin: 0 auto 1rem auto;
+  animation: rotation 0.8s linear infinite;
+}
+
+@keyframes rotation {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.zone-chargement p {
+  color: var(--texte-clair);
+  font-size: 0.9rem;
+}
+
+.question {
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+
+.reponse {
+  color: var(--vert);
+  font-weight: 600;
+}
+
+.zone-erreur {
+  background-color: #fee2e2;
+  border-left: 4px solid var(--rouge);
+  border-radius: 6px;
+  padding: 0.9rem 1rem;
+  text-align: left;
+  font-size: 0.9rem;
+}
+
+.btn-nouvelle-blague {
+  display: inline-block;
+  margin-top: 1.5rem;
+  background-color: var(--vert);
+  color: #ffffff;
+  text-decoration: none;
+  padding: 0.6rem 1.4rem;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.btn-nouvelle-blague:hover {
+  background-color: #0d9668;
+}
+
+.btn-nouvelle-blague:focus-visible {
+  outline: 3px solid var(--texte);
+  outline-offset: 2px;
+}
+
+.pied {
+  text-align: center;
+  color: var(--texte-clair);
+  font-size: 0.8rem;
+  padding: 1rem;
+}
+
+.pied a {
+  color: var(--texte-clair);
+}
